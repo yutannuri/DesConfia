@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Desconfia: plataforma educativa de prevenção contra golpes digitais.">
+
+    <title>Desconfia | Segurança Digital</title>
+
+    <!-- CSS: aqui começa a maquiagem dessa criatura. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fonte para dar aquela identidade tecnológica. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO: a primeira coisa que o usuário encontra. -->
+    <header class="header">
+
+        <a href="#inicio" class="logo" aria-label="Desconfia - Página inicial">
+            <span class="logo-des">DES</span><span class="logo-confia">CONFIA</span>
+            <span class="logo-subtitle">SEGURANÇA DIGITAL</span>
+        </a>
+
+        <nav class="navigation" aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#conteudos">Conteúdos</a>
+            <a href="#prevencao">Prevenção</a>
+            <a href="#analisador">Analisar mensagem</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+        <a href="#login" class="button button-outline">Entrar</a>
+
+    </header>
+
+    <main>
+
+        <!-- APRESENTAÇÃO: vamos deixar claro o propósito da plataforma. -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="section-tag">PROTEÇÃO COMEÇA COM INFORMAÇÃO</span>
+
+                <h1>
+                    Na internet,<br>
+                    <span class="text-highlight">desconfiar</span> também<br>
+                    é se proteger.
+                </h1>
+
+                <p>
+                    Aprenda a identificar golpes digitais, reconhecer mensagens
+                    suspeitas e proteger suas informações pessoais.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#analisador" class="button button-primary">
+                        Analisar mensagem
+                    </a>
+
+                    <a href="#conteudos" class="button button-secondary">
+                        Aprender a se proteger
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-decoration" aria-hidden="true">
+                <div class="shield">
+                    <span>!</span>
+                </div>
+                <div class="decoration-circle circle-one"></div>
+                <div class="decoration-circle circle-two"></div>
+            </div>
+
+        </section>
+
+        <!-- CONTEÚDOS EDUCATIVOS -->
+        <section class="content-section" id="conteudos">
+
+            <div class="section-heading">
+                <span class="section-tag">CONHECIMENTO É DEFESA</span>
+                <h2>Aprenda a reconhecer as ameaças</h2>
+                <p>
+                    Conheça os golpes mais comuns e descubra como se proteger.
+                </p>
+            </div>
+
+            <div class="content-grid">
+
+                <article class="content-card">
+                    <span class="card-icon">01</span>
+                    <h3>Phishing</h3>
+                    <p>
+                        Mensagens e páginas falsas criadas para roubar
+                        informações pessoais.
+                    </p>
+                    <a href="#conteudo-phishing">Saiba mais →</a>
+                </article>
+
+                <article class="content-card">
+                    <span class="card-icon">02</span>
+                    <h3>Golpes financeiros</h3>
+                    <p>
+                        Fraudes envolvendo transferências, pagamentos
+                        e falsas oportunidades.
+                    </p>
+                    <a href="#conteudo-financeiro">Saiba mais →</a>
+                </article>
+
+                <article class="content-card">
+                    <span class="card-icon">03</span>
+                    <h3>Engenharia social</h3>
+                    <p>
+                        Técnicas de manipulação utilizadas para enganar
+                        e explorar a confiança das pessoas.
+                    </p>
+                    <a href="#conteudo-social">Saiba mais →</a>
+                </article>
+
+                <article class="content-card">
+                    <span class="card-icon">04</span>
+                    <h3>Deepfakes</h3>
+                    <p>
+                        Conteúdos manipulados digitalmente que podem
+                        simular pessoas e situações reais.
+                    </p>
+                    <a href="#conteudo-deepfake">Saiba mais →</a>
+                </article>
+
+            </div>
+
+
+            <!-- DETALHES DOS CONTEÚDOS EDUCATIVOS -->
+
+            <div class="content-details">
+
+                <article id="conteudo-phishing" class="content-card">
+                    <h3>O que é phishing?</h3>
+                    <p>Phishing é uma tentativa de fraude em que criminosos se passam por empresas ou instituições
+                        confiáveis para obter dados pessoais, senhas ou informações financeiras.</p>
+                    <p><strong>Sinais de alerta:</strong> links suspeitos, mensagens inesperadas, erros de escrita e
+                        solicitações urgentes de dados.</p>
+                    <a href="#conteudos">← Voltar aos conteúdos</a>
+                </article>
+
+                <article id="conteudo-financeiro" class="content-card">
+                    <h3>Golpes financeiros</h3>
+                    <p>São fraudes que tentam induzir pessoas a realizar pagamentos, transferências ou compartilhar
+                        informações bancárias.</p>
+                    <p><strong>Sinais de alerta:</strong> promessas de lucro fácil, cobranças inesperadas e pedidos de
+                        Pix sob pressão.</p>
+                    <a href="#conteudos">← Voltar aos conteúdos</a>
+                </article>
+
+                <article id="conteudo-social" class="content-card">
+                    <h3>Engenharia social</h3>
+                    <p>É a manipulação de pessoas para conseguir informações, acesso ou vantagens. O criminoso explora
+                        confiança, medo, curiosidade ou urgência.</p>
+                    <p><strong>Sinais de alerta:</strong> alguém se passando por conhecido, suporte técnico ou
+                        autoridade para solicitar informações.</p>
+                    <a href="#conteudos">← Voltar aos conteúdos</a>
+                </article>
+
+                <article id="conteudo-deepfake" class="content-card">
+                    <h3>Deepfakes</h3>
+                    <p>São conteúdos de áudio, imagem ou vídeo manipulados por inteligência artificial para simular
+                        pessoas ou situações reais.</p>
+                    <p><strong>Prevenção:</strong> verifique a origem do conteúdo e confirme pedidos incomuns por outro
+                        canal de comunicação.</p>
+                    <a href="#conteudos">← Voltar aos conteúdos</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ANALISADOR: coração funcional do nosso MVP. -->
+        <section class="analyzer-section" id="analisador">
+
+            <div class="section-heading">
+                <span class="section-tag">FERRAMENTA DE ANÁLISE</span>
+                <h2>Recebeu uma mensagem suspeita?</h2>
+                <p>
+                    Insira o conteúdo abaixo para identificar possíveis
+                    sinais de alerta.
+                </p>
+            </div>
+
+            <div class="analyzer-box">
+
+                <label for="message-input">
+                    Cole aqui a mensagem que deseja analisar:
+                </label>
+
+                <textarea id="message-input" placeholder="Cole a mensagem suspeita aqui..." maxlength="5000"
+                    rows="7"></textarea>
+
+                <div class="analyzer-footer">
+                    <span id="character-count">0 / 5000 caracteres</span>
+
+                    <button type="button" id="analyze-button" class="button button-primary">
+                        Analisar mensagem
+                    </button>
+                </div>
+
+                <div id="analysis-result" class="analysis-result" aria-live="polite" tabindex="-1"></div>
+
+            </div>
+
+            <p class="disclaimer">
+                Atenção: a ferramenta identifica indicadores de risco.
+                O resultado não confirma se uma mensagem é fraudulenta
+                ou segura.
+            </p>
+
+        </section>
+
+        <!-- PREVENÇÃO -->
+        <section class="prevention-section" id="prevencao">
+
+            <div class="section-heading">
+                <span class="section-tag">PROTEJA-SE</span>
+                <h2>Pequenas atitudes fazem diferença</h2>
+            </div>
+
+            <div class="prevention-grid">
+
+                <div class="prevention-item">
+                    <span>01</span>
+                    <p>Não clique em links desconhecidos.</p>
+                </div>
+
+                <div class="prevention-item">
+                    <span>02</span>
+                    <p>Confira a identidade de quem enviou a mensagem.</p>
+                </div>
+
+                <div class="prevention-item">
+                    <span>03</span>
+                    <p>Nunca compartilhe senhas ou códigos de autenticação.</p>
+                </div>
+
+                <div class="prevention-item">
+                    <span>04</span>
+                    <p>Desconfie de pedidos urgentes envolvendo dinheiro.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="about-section" id="sobre">
+
+            <span class="section-tag">SOBRE O PROJETO</span>
+
+            <h2>Confie na informação. Questione o desconhecido.</h2>
+
+            <p>
+                O Desconfia é uma plataforma educativa desenvolvida para
+                promover a conscientização sobre segurança digital e
+                auxiliar usuários na identificação inicial de possíveis golpes.
+            </p>
+
+            <div class="project-limits" id="limites">
+                <h3>Privacidade e limitações</h3>
+                <p>
+                    A análise é indicativa e não confirma se uma mensagem é segura ou fraudulenta.
+                    Não cole senhas, códigos de acesso ou outros dados sensíveis.
+                    Confira solicitações por canais oficiais.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- ACESSO: a autenticação ainda não está disponível nesta versão. -->
+        <section class="login-section" id="login">
+            <span class="section-tag">ÁREA DO USUÁRIO</span>
+            <h2>Entrar na sua conta</h2>
+            <p>
+                O acesso a contas e ao histórico de análises está previsto no projeto,
+                mas a autenticação ainda não está disponível nesta versão.
+            </p>
+            <a href="#conteudos" class="button button-secondary">Consultar conteúdos educativos</a>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <a href="#inicio" class="logo">
+            <span class="logo-des">DES</span><span class="logo-confia">CONFIA</span>
+        </a>
+
+        <p>Educação digital também é proteção.</p>
+
+        <nav class="footer-navigation" aria-label="Links do rodapé">
+            <a href="#sobre">Sobre o projeto</a>
+            <a href="#limites">Privacidade e limitações</a>
+            <a href="#inicio">Página inicial</a>
+        </nav>
+
+        <span>© 2026 Desconfia — Projeto acadêmico.</span>
+
+    </footer>
+
+    <!-- JavaScript: agora a página vai começar a pensar. -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
