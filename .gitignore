@@ -1,0 +1,12 @@
+# Arquivos do VS Code
+.vscode/
+
+# Arquivos compilados Java
+*.class
+
+# Banco de dados local
+database/*.db
+
+# Logs e arquivos temporários
+*.log
+*.tmp
